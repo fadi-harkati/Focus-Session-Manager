@@ -32,13 +32,13 @@ class ProductivitySuite:
     def toggle_focus(self):
         if not self.running:
             self.running = True
-            self.status.config(text="Session active - Focus Mode ON", fg="#107C10") # Vert plus moderne
-            self.btn.config(text="Stop Session", bg="#D9534F") # Rouge pour le stop
+            self.status.config(text="Session active - Focus Mode ON", fg="#107C10") 
+            self.btn.config(text="Stop Session", bg="#D9534F") 
             self.update_timer()
         else:
             self.running = False
             self.status.config(text="Session interrupted", fg="#D9534F")
-            self.btn.config(text="Start Focus Session", bg="#0078D7") # Bleu Microsoft standard
+            self.btn.config(text="Start Focus Session", bg="#0078D7") 
 
     def update_timer(self):
         if self.running and self.time_left > 0:
@@ -51,7 +51,7 @@ class ProductivitySuite:
             self.status.config(text="Session finished! Great job.", fg="#0078D7")
             self.running = False
             self.btn.config(text="Start Focus Session", bg="#0078D7")
-            self.time_left = self.initial_time # Réinitialisation du timer
+            self.time_left = self.initial_time 
 
 if __name__ == "__main__":
     root = tk.Tk()
